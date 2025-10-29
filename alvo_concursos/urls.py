@@ -5,6 +5,7 @@ from django.urls import path, include
 from django.conf import settings
 # Importa funções para servir arquivos estáticos e de mídia durante o desenvolvimento
 from django.conf.urls.static import static
+from django.http import HttpResponse
 
 # Define as rotas principais do projeto
 urlpatterns = [
@@ -12,6 +13,11 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     # Inclui as URLs do aplicativo 'landing' na rota raiz. Todas as URLs definidas em landing/urls.py estarão acessíveis a partir da raiz do site
     path('', include('landing.urls')),
+    # Rota para Service Worker (evita erro 404)
+    path('sw.js', lambda request: HttpResponse(
+        open('sw.js', 'r').read(), 
+        content_type='application/javascript'
+    )),
 ]
 
 # Adiciona configurações para servir arquivos de mídia e estáticos durante o desenvolvimento
