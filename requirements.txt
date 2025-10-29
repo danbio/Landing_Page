@@ -1,0 +1,19 @@
+# Core Django
+Django==5.2
+
+# Configuration
+python-decouple==3.8
+
+# Forms
+django-crispy-forms==2.3
+crispy-bootstrap5==2024.10
+
+# Images
+Pillow==10.4.0
+
+# Production Server & Static Files
+gunicorn==23.0.0
+whitenoise==6.8.2
+# Database (PostgreSQL for production)
+psycopg2-binary==2.9.10
+

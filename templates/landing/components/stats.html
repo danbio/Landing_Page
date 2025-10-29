@@ -1,0 +1,31 @@
+{% load static %}
+<section class="py-5" style="background-color: #f8f9fa;">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 mb-4">
+                <div class="stat-item">
+                    <h2 class="stat-value text-orange">{{ total_students|default:"50.000" }}+</h2>
+                    <p class="mb-0">Alunos Ativos</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-item">
+                    <h2 class="stat-value text-orange">{{ total_approved|default:"12.500" }}+</h2>
+                    <p class="mb-0">Aprovados</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-item">
+                    <h2 class="stat-value text-orange">{{ approval_rate|default:"89" }}%</h2>
+                    <p class="mb-0">Taxa de Aprovação</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-item">
+                    <h2 class="stat-value text-orange">{{ active_today|default:"1.247" }}</h2>
+                    <p class="mb-0">Cadastrados Hoje</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

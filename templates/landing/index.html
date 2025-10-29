@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+  <div class="app">
+    <!-- Header -->
+    {% include 'landing/components/header.html' %}
+
+    <main>
+      <!-- Hero Section -->
+      {% include 'landing/components/hero.html' %}
+
+      <!-- Stats Section -->
+      {% include 'landing/components/stats.html' %}
+
+      <!-- FAQ Section -->
+      {% include 'landing/components/faq.html' %}
+
+      <!-- CTA Section -->
+      {% include 'landing/components/cta.html' %}
+    </main>
+
+    <!-- Footer -->
+    {% include 'landing/components/footer.html' %}
+  </div>
+{% endblock %}
+
+{% block extra_js %}
+  <script>
+    // URL para submissão do formulário
+    window.SUBMIT_LEAD_URL = "{% url 'landing:submit_lead' %}"
+    window.CSRF_TOKEN = '{{ csrf_token }}'
+  </script>
+{% endblock %}
