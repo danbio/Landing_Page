@@ -579,4 +579,5 @@ Todos os direitos reservados.
 
 **Stack:** Django 5.2 | Bootstrap 5.3 | PostgreSQL | Whitenoise | Gunicorn
 
-**Última atualização:** 2025 | **Versão:** 2.0.0 (Refatorado)
+**Última atualização:** 2025 | **Versão:** 2.0.0 (Refatorado)#   L a n d i n g _ P a g e  
+ 
